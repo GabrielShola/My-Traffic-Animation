@@ -1,0 +1,267 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.house {
+    background-image: url(./images/imgi_1_skye.jpg);
+    width: 100vw;
+    height: 45vh;
+   
+   
+}
+
+.house .aero img {
+     height: 100px;
+    width: 400px;
+    position: absolute;
+    top: 3px;
+    animation: aero 3s linear 0s infinite  ;
+    
+
+}
+@keyframes aero{
+    0%{
+        transform: translate(1720px, 0);
+    }
+    100%{
+        transform: translate(-1000px);
+    }
+}
+.house .helicopter img
+{
+     height: 250px;
+    width:300px;
+    position: absolute;
+    top: 20px;
+    animation: helicopter 4s linear infinite;
+}
+@keyframes helicopter {
+    0% {
+        transform: translate(1720px, 0);
+    }
+    100% {
+        transform: translate(-1000px);
+
+    }
+    
+}
+.house .pedes-1 img{
+    height: 150px;
+    width:200px;
+    position: absolute;
+    top: 95px;
+    animation: pedes-1 13s linear infinite;
+
+}
+@keyframes pedes-1 {
+   0% {
+        transform: translate(-100px, 0px);
+    }
+    to {
+        transform: translate(1500px, 0px);
+
+    }
+    
+}
+
+.house .pedes-2 img{
+     height: 150px;
+    width:200px;
+    position: absolute;
+    top: 95px;
+    animation: pedes-2 13s linear infinite;
+
+}
+@keyframes pedes-2 {
+   0% {
+        transform: translate(1720px, 0px);
+    }
+    100% {
+        transform: translate(-1500px, 0px);
+
+    }
+    
+}
+.house .pedes-3 img{
+      height: 150px;
+    width:150px;
+    position: absolute;
+    top: 170px;
+    animation: pedes-3 5s linear infinite;
+
+}
+@keyframes pedes-3 {
+    0% {
+        transform: translate(1720px, 0);
+    }
+    100% {
+        transform: translate(-1000px);
+
+    }
+    
+}
+.house .pedes-4 img{
+    height: 250px;
+    width:250px;
+    position: absolute;
+    top: 135px;
+    animation: pedes-4 6s linear infinite;
+
+}
+@keyframes pedes-4 {
+    0% {
+        transform: translate(1720px, 0);
+    }
+    100% {
+        transform: translate(-1000px);
+
+    }
+    
+}
+
+
+.house img{
+    width: 99vw;
+}
+.road-white{
+    width: 100vw;
+    height: 5vh;
+    background-color: rgb(250, 249, 249);
+}
+.road-green{
+     width: 100vw;
+    height: 2vh;
+    background-color: rgb(2, 250, 22);
+
+}
+.sky-road img{
+    width: 100vw;
+    height: 32vh;
+   
+    padding-bottom: 50px;
+
+
+}
+.road-plane{
+    background-color: rgb(63, 60, 60);
+    height: 40vh;
+    width: 100vw;
+    
+    position: fixed;
+    
+}
+
+.road-plane .pedes-5 img{
+    height: 250px;
+    width:150px;
+    position: absolute;
+    
+    animation: pedes-5 4s linear infinite;
+
+}
+@keyframes pedes-5 {
+    0% {
+        transform: translate(1720px, 0);
+    }
+    100% {
+        transform: translate(-1000px);
+
+    }
+    
+}
+.road-plane .pedes-6 img{
+    height: 170px;
+    width:120px;
+    position: absolute;
+    top: 20px;
+    left: 900px;
+    
+
+}
+.road-plane .pedes-7 img{
+    height: 170px;
+    width:120px;
+    position: absolute;
+    top: 20px;
+    left: 500px;
+    
+
+}
+
+.road-plane .pedes-8 img{
+    height: 90px;
+    width:190px;
+    position: absolute;
+    top: 150px;
+    animation: pedes-8 3s linear infinite;
+
+}
+@keyframes pedes-8 {
+   0% {
+        transform: translate(-100px, 0px);
+    }
+    to {
+        transform: translate(1500px, 0px);
+
+    }
+    
+}
+
+.road-plane .pedes-9 img{
+    height: 120px;
+    width:120px;
+    position: absolute;
+    top: 220px;
+    left: 10px;
+    
+
+}
+
+.road-plane .pedes-10 img{
+    height: 120px;
+    width:120px;
+    position: absolute;
+    top: 220px;
+    left: 330px;
+
+}
+.road-plane .pedes-11 img{
+    height: 90px;
+    width:100px;
+    position: absolute;
+    top: 200px;
+    animation: pedes-11 6s linear infinite;
+
+}
+@keyframes pedes-11 {
+   0% {
+        transform: translate(-100px, 0px);
+    }
+    to {
+        transform: translate(1500px, 0px);
+
+    }
+    
+}
+.road-plane .pedes-12 img{
+    height: 90px;
+    width:100px;
+    position: absolute;
+    top: 230px;
+    animation: pedes-12 4s linear infinite;
+
+}
+@keyframes pedes-12 {
+   0% {
+        transform: translate(-100px, 0px);
+    }
+    to {
+        transform: translate(1500px, 0px);
+
+    }
+    
+}
+
+
+
