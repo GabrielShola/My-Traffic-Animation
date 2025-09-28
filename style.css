@@ -152,11 +152,11 @@
     
 }
 
-.road-plane .pedes-5 img{
+.road-plane .sky-road .pedes-5 img{
     height: 250px;
     width:150px;
     position: absolute;
-    
+    top: 0px;
     animation: pedes-5 4s linear infinite;
 
 }
